@@ -1,0 +1,78 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+/*Сброс стилей*/
+
+body {
+    background-color: #f5f7fa;
+    color: #333;
+    line-height: 1.6;
+}
+
+.hero i {
+    font-size: 1.5rem;
+}
+
+.hero .lead {
+    font-size: 1.8rem;
+    color: #191970;
+    font-weight: 600;
+}
+
+.carousel-caption h4 {
+    font-size: 2.2rem;
+}
+
+.carousel-caption h5 {
+    font-size: 1.5rem;
+}
+
+.carousel-item img {
+    height: 600px; /* увеличиваем высоту */
+    max-width: 90%; /* уменьшаем ширину всей карусели */
+    margin: 0 auto; /* центрируем */
+}
+
+.carousel-control-prev {
+    left: 10px; /* Уменьшаем отступ слева */
+}
+
+.carousel-control-next {
+    right: 10px; /* Уменьшаем отступ справа */
+}
+.navbar-custom 
+{
+    background: linear-gradient(135deg, #2c3e50, #4a6491) !important;
+}
+.navbar-custom .navbar-brand,
+.navbar-custom .nav-link 
+{
+    color: white !important;
+    transition: color 0.3s ease;
+}
+.navbar-custom .nav-link:hover 
+{
+    color: #e6e6e6 !important;
+}
+.navbar-custom .nav-link.auth:hover 
+{
+    color: #a8e6cf !important;
+}
+.navbar-custom .nav-link.logout:hover 
+{
+    color: #ff6b6b !important;
+}
+.hover-text-white 
+{
+    transition: color 0.3s ease;
+}
+.hover-text-white:hover 
+{
+    color: white !important;
+}
+main{
+    min-height: 80vh;
+}

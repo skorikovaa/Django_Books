@@ -1,0 +1,37 @@
+﻿<!-- templates/links.html -->
+{% extends 'app/base.html' %}
+{% load static %}
+
+{% block title %}Полезные ссылки - Электронная Библиотека{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'css/links.css' %}">
+{% endblock %}
+
+{% block content %}
+<div class="container">
+    <section class="resources">
+        <h2 class="section-title">Полезные ресурсы</h2>
+        <div class="resources-list">
+            <div class="resource-card">
+                <img src="{% static 'app/content/Nazionalnaya.webp' %}" alt="Современная библиотека" width="350" height="300">
+                <h3>Национальная электронная библиотека (НЭБ)</h3>
+                <p>Крупнейший государственный проект, предоставляющий доступ к оцифрованным изданиям из фондов российских библиотек. Незаменимый ресурс для студентов и исследователей.</p>
+                <a href="https://rusneb.ru" target="_blank">Посетить сайт  </a>
+            </div>
+            <div class="resource-card">
+                <img src="{% static 'app/content/Biblioteka mochkowa.webp' %}" Русскоязычная электронная библиотека в Интернете" width="350" height="300">
+                <h3>Библиотека Максима Мошкова (Lib.ru)</h3>
+                <p>Одна из старейших и самых известных бесплатных электронных библиотек в российском интернете. Здесь можно найти огромное количество произведений классической и современной литературы.</p>
+                <a href="http://www.lib.ru" target="_blank">Посетить сайт  </a>
+            </div>
+            <div class="resource-card">
+                <img src=" {% static 'app/content/Google Academy.webp' %}" alt="Расширенный поиск" width="350" height="300">
+                <h3>Google Академия  (Google Scholar)</h3>
+                <p>Мощный поисковый инструмент для научной литературы: статьи, диссертации, книги и тезисы из различных областей знаний. Помогает отслеживать цитируемость публикаций.</p>
+                <a href="https://scholar.google.com" target="_blank">Посетить сайт  </a>
+            </div>
+        </div>
+    </section>
+</div>
+    {% endblock %}

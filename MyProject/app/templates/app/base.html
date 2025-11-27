@@ -1,0 +1,104 @@
+<!-- templates/base.html -->
+<!DOCTYPE html>
+{% load static %}
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}E-Library{% endblock %}</title>
+    <link rel="icon" href="{% static 'app/content/favicon.ico' %}" type="image/x-icon">
+    <link rel="shortcut icon" href="{% static 'app/content/favicon.ico' %}">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="{% static 'css/base.css'%}" rel="stylesheet">
+    <script src="{% static 'app/scripts/jquery-1.10.2.js' %}"></script>
+
+    {% block extra_css %}{% endblock %}
+    {% block extra_js %}{% endblock %}
+</head>
+<body>
+    <!-- Header Section -->
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-custom">
+            <div class="container-fluid">
+                <!-- Левая часть: логотип и основные ссылки -->
+                <div class="logo-icon">📚</div>
+                <a class="navbar-brand" href="{% url 'index' %}">E-library</a>
+                <a href="/" class="navbar-brand">
+                    <img src="{% static 'app/content/Loujnbg.png' %}" alt="logo" width="40" height="40">
+                </a>
+
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item"><a class="nav-link" href="{% url 'index' %}">Главная</a></li>
+                        <li class="nav-item"><a class="nav-link" href="{% url 'catalog' %}">Каталог</a></li>
+                        <li class="nav-item"><a class="nav-link" href="{% url 'about' %}">О нас</a></li>
+                        <li class="nav-item"><a class="nav-link" href="{% url 'links' %}">Полезные ссылки</a></li>
+                        <li class="nav-item"><a class="nav-link" href="{% url 'blog' %}">Блог</a></li>
+                        {% if user.is_superuser %}
+                        <li class="nav-item">
+                            <a class="nav-link" href="{% url 'newpost' %}">Добавить статью</a>
+                        </li>
+                        {% endif %}
+                        <li class="nav-item"><a class="nav-link" href="{% url 'videopost' %}">Видео</a></li>
+                        <li class="nav-item"><a class="nav-link" href="{% url 'contact' %}">Контакты</a></li>
+                    </ul>
+                </div>
+            </div>
+            {% if user.is_authenticated %}
+            <div id="userWelcomeSection" class="d-flex align-items-center ms-3">
+                <span class="navbar-text text-white flex-grow-1 text-truncate me-3">
+                    Добро пожаловать, <strong>{{ user.username }}</strong>!
+                </span>
+                <a href="{% url 'logout' %}" class="btn btn-outline-light btn-sm">
+                    Выход
+                </a>
+            </div>
+            {% else %}
+            <div class="d-flex align-items-center ms-3">
+                <a href="{% url 'login' %}" class="btn btn-outline-light btn-sm">Вход</a>
+            </div>
+            {% endif %}
+        </nav>
+    </header>
+
+
+    <!-- Main Content -->
+    <main>
+        {% block content %}
+        {% endblock %}
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white pt-4 pb-3">
+        <div class="container">
+            <div class="row justify-content-center text-center">
+                <!-- Логотип -->
+                <div class="col-12 mb-3">
+                    <div class="d-flex align-items-center justify-content-center">
+                        <div class="fs-3 me-2">📚</div>
+                        <div class="h4 mb-0">E-Library</div>
+                    </div>
+                </div>
+
+                <!-- Ссылки -->
+                <div class="col-12 mb-3">
+                    <div class="d-flex flex-wrap justify-content-center gap-3">
+                        <a href="{% url 'index' %}" class="text-decoration-none text-light-emphasis hover-text-white">Главная</a>
+                        <a href="{% url 'catalog' %}" class="text-decoration-none text-light-emphasis hover-text-white">Каталог</a>
+                        <a href="{% url 'about' %}" class="text-decoration-none text-light-emphasis hover-text-white">О нас</a>
+                        <a href="{% url 'contact' %}" class="text-decoration-none text-light-emphasis hover-text-white">Контакты</a>
+                    </div>
+                </div>
+
+                <!-- Копирайт -->
+                <div class="col-12">
+                    <div class="text-secondary small">
+                        2025 Электронно-библиотечная система E-Library. Все права защищены.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

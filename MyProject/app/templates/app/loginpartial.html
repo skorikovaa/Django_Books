@@ -1,0 +1,33 @@
+﻿{% extends "app/base.html" %}
+{% load static %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'css/login.css' %}">
+{% endblock %}
+
+{% block title %}Выход из системы{% endblock %}
+
+{% block content %}
+<div class="container my-5">
+    <div class="row justify-content-center">
+        <div class="col-lg-6 col-md-8">
+            <!-- Сообщение о выходе -->
+            <section class="logout-message bg-white rounded-3 shadow-lg p-5 text-center">
+                <div class="mb-4">
+                    <h1 class="h2 fw-bold text-primary mb-3">Выход из системы</h1>
+                    <p class="text-muted">Вы успешно вышли из вашей учетной записи.</p>
+                </div>
+
+                <div class="d-grid gap-3">
+                    <a href="{% url 'login' %}" class="btn btn-primary btn-lg">
+                        Войти снова
+                    </a>
+                    <a href="/" class="btn btn-outline-secondary">
+                        Вернуться на главную
+                    </a>
+                </div>
+            </section>
+        </div>
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,62 @@
+/* Кастомные стили для Bootstrap компонентов */
+.transition-all {
+    transition: all 0.3s ease;
+}
+
+.resource-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1) !important;
+}
+
+/* Кастомные цвета для соответствия дизайну */
+:root {
+    --primary: #2c3e50;
+    --secondary: #4a6491;
+    --text-light: #6c757d;
+}
+
+.text-primary {
+    color: var(--primary) !important;
+}
+
+.bg-primary {
+    background-color: var(--primary) !important;
+}
+
+.bg-secondary {
+    background-color: var(--secondary) !important;
+}
+
+.btn-primary {
+    background-color: var(--secondary) !important;
+    border-color: var(--secondary) !important;
+}
+
+.btn-primary:hover {
+    background-color: #3a567d !important;
+    border-color: #3a567d !important;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .links-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .categories {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .category-btn {
+        width: 80%;
+    }
+
+    .display-5 {
+        font-size: 1.8rem;
+    }
+
+    .card-img-top {
+        height: 200px !important;
+    }
+}

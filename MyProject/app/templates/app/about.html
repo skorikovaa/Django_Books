@@ -1,0 +1,106 @@
+﻿<!-- templates/about.html -->
+{% extends 'app/base.html' %}
+{% load static %}
+
+{% block title %}О нашей электронно-библиотечной системе | E-Library{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'css/about.css' %}">
+{% endblock %}
+
+{% block content %}
+<!-- Hero Section -->
+<section class="hero bg-primary text-white py-5">
+    <div class="container">
+        <div class="row justify-content-center text-center">
+            <div class="text-center py-4">
+                <h1 class="display-5 fw-bold mb-3">О нашей электронно-библиотечной системе</h1>
+                <p class="lead mb-0">Узнайте больше о нашей миссии, возможностях и ресурсах</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Основной контент -->
+<div class="container my-5">
+    <section class="about-content">
+        <!-- Наша миссия и возможности -->
+        <section class="section mb-5">
+            <div class="row justify-content-center mb-4">
+                <div class="col-lg-8 text-center">
+                    <h2 class="section-title display-5 fw-bold text-dark mb-4">Наша миссия и возможности</h2>
+                </div>
+            </div>
+
+            <div class="row g-4">
+                <!-- Первый блок -->
+                <div class="col-lg-6">
+                    <div class="text-block bg-white p-4 rounded shadow-sm h-100">
+                        <div class="text-center mb-4">
+                            <img src="{% static 'app/content/Dostup k znaniym.webp' %}" alt="Библиотека с книгами" class="img-fluid rounded">
+                        </div>
+                        <h3 class="h4 fw-bold text-dark mb-3">Доступ к знаниям для всех</h3>
+                        <p class="text-muted">В современном мире доступ к информации является ключевым. Наша электронно-библиотечная система создана для того, чтобы стать вашим универсальным и удобным порталом в мир литературы и научных знаний. Мы предлагаем обширный каталог, в котором вы легко найдете книги тысяч авторов — от классической художественной литературы и современных бестселлеров до узкоспециализированных научных трудов, учебников и периодических изданий.</p>
+                        <p class="text-muted mb-0">Удобный поиск по названию, автору, ключевым словам или тематике позволяет за секунды отыскать нужную книгу и получить к ней мгновенный доступ с любого устройства.</p>
+                    </div>
+                </div>
+
+                <!-- Второй блок -->
+                <div class="col-lg-6">
+                    <div class="text-block bg-white p-4 rounded shadow-sm h-100">
+                        <div class="text-center mb-4">
+                            <img src="{% static 'app/content/Instrumenti.webp' %}" alt="Книги в зале" class="img-fluid rounded">
+                        </div>
+                        <h3 class="h4 fw-bold text-dark mb-3">Инструменты для эффективной работы</h3>
+                        <p class="text-muted">Став читателем нашей системы, вы получаете не просто удаленный доступ к цифровым полкам, а мощный инструмент для работы и обучения. Все книги представлены в удобных форматах, а встроенные функции позволяют создавать закладки, выделять важные фрагменты текста и формировать собственные коллекции литературы.</p>
+                        <p class="text-muted mb-0">Мы стремимся сделать процесс чтения и исследования максимально продуктивным, экономя ваше время и открывая безграничные возможности для образования и саморазвития. Наша система постоянно развивается, добавляя новые функции и расширяя коллекцию изданий.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Ключевые возможности -->
+        <section class="features mb-5">
+            <div class="row justify-content-center mb-4">
+                <div class="col-lg-8 text-center">
+                    <h2 class="section-title display-5 fw-bold text-dark mb-4">Ключевые возможности</h2>
+                </div>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3">
+                    <div class="feature-card bg-white p-4 rounded shadow-sm text-center h-100 transition-all">
+                        <div class="feature-icon fs-1 mb-3">🔍</div>
+                        <h3 class="h5 fw-bold text-dark mb-3">Умный поиск</h3>
+                        <p class="text-muted mb-0">Мощная система поиска по авторам, названиям, ключевым словам и тематикам</p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="feature-card bg-white p-4 rounded shadow-sm text-center h-100 transition-all">
+                        <div class="feature-icon fs-1 mb-3">📱</div>
+                        <h3 class="h5 fw-bold text-dark mb-3">Доступ с любого устройства</h3>
+                        <p class="text-muted mb-0">Читайте на компьютере, планшете или смартфоне с синхронизацией прогресса</p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="feature-card bg-white p-4 rounded shadow-sm text-center h-100 transition-all">
+                        <div class="feature-icon fs-1 mb-3">📖</div>
+                        <h3 class="h5 fw-bold text-dark mb-3">Удобное чтение</h3>
+                        <p class="text-muted mb-0">Настраиваемый интерфейс чтения, закладки, заметки и выделение текста</p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="feature-card bg-white p-4 rounded shadow-sm text-center h-100 transition-all">
+                        <div class="feature-icon fs-1 mb-3">📚</div>
+                        <h3 class="h5 fw-bold text-dark mb-3">Обширная коллекция</h3>
+                        <p class="text-muted mb-0">Тысячи книг различных жанров и направлений постоянно пополняются</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </section>
+</div>
+{% endblock %}

@@ -1,0 +1,389 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kravt\\Desktop\\MyProject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3F238237-D45C-4E17-B2E8-B10DDB5AF1CB}|MyProject\\MyProject.pyproj|C:\\Users\\kravt\\Desktop\\MyProject\\MyProject\\app\\templates\\app\\blog.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3F238237-D45C-4E17-B2E8-B10DDB5AF1CB}|MyProject\\MyProject.pyproj|solutionrelative:MyProject\\app\\templates\\app\\blog.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F238237-D45C-4E17-B2E8-B10DDB5AF1CB}|MyProject\\MyProject.pyproj|C:\\Users\\kravt\\Desktop\\MyProject\\MyProject\\app\\static\\css\\contact.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{3F238237-D45C-4E17-B2E8-B10DDB5AF1CB}|MyProject\\MyProject.pyproj|solutionrelative:MyProject\\app\\static\\css\\contact.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F238237-D45C-4E17-B2E8-B10DDB5AF1CB}|MyProject\\MyProject.pyproj|C:\\Users\\kravt\\Desktop\\MyProject\\MyProject\\app\\static\\css\\base.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{3F238237-D45C-4E17-B2E8-B10DDB5AF1CB}|MyProject\\MyProject.pyproj|solutionrelative:MyProject\\app\\static\\css\\base.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F238237-D45C-4E17-B2E8-B10DDB5AF1CB}|MyProject\\MyProject.pyproj|C:\\Users\\kravt\\Desktop\\MyProject\\MyProject\\app\\templates\\app\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3F238237-D45C-4E17-B2E8-B10DDB5AF1CB}|MyProject\\MyProject.pyproj|solutionrelative:MyProject\\app\\templates\\app\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F238237-D45C-4E17-B2E8-B10DDB5AF1CB}|MyProject\\MyProject.pyproj|C:\\Users\\kravt\\Desktop\\MyProject\\MyProject\\app\\forms.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{3F238237-D45C-4E17-B2E8-B10DDB5AF1CB}|MyProject\\MyProject.pyproj|solutionrelative:MyProject\\app\\forms.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F238237-D45C-4E17-B2E8-B10DDB5AF1CB}|MyProject\\MyProject.pyproj|C:\\Users\\kravt\\Desktop\\MyProject\\MyProject\\app\\templates\\app\\contact.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3F238237-D45C-4E17-B2E8-B10DDB5AF1CB}|MyProject\\MyProject.pyproj|solutionrelative:MyProject\\app\\templates\\app\\contact.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F238237-D45C-4E17-B2E8-B10DDB5AF1CB}|MyProject\\MyProject.pyproj|C:\\Users\\kravt\\Desktop\\MyProject\\MyProject\\app\\views.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{3F238237-D45C-4E17-B2E8-B10DDB5AF1CB}|MyProject\\MyProject.pyproj|solutionrelative:MyProject\\app\\views.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F238237-D45C-4E17-B2E8-B10DDB5AF1CB}|MyProject\\MyProject.pyproj|C:\\Users\\kravt\\Desktop\\MyProject\\MyProject\\app\\templates\\app\\videopost.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3F238237-D45C-4E17-B2E8-B10DDB5AF1CB}|MyProject\\MyProject.pyproj|solutionrelative:MyProject\\app\\templates\\app\\videopost.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F238237-D45C-4E17-B2E8-B10DDB5AF1CB}|MyProject\\MyProject.pyproj|C:\\Users\\kravt\\Desktop\\MyProject\\MyProject\\app\\models.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{3F238237-D45C-4E17-B2E8-B10DDB5AF1CB}|MyProject\\MyProject.pyproj|solutionrelative:MyProject\\app\\models.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F238237-D45C-4E17-B2E8-B10DDB5AF1CB}|MyProject\\MyProject.pyproj|C:\\Users\\kravt\\Desktop\\MyProject\\MyProject\\app\\templates\\app\\blogpost.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3F238237-D45C-4E17-B2E8-B10DDB5AF1CB}|MyProject\\MyProject.pyproj|solutionrelative:MyProject\\app\\templates\\app\\blogpost.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F238237-D45C-4E17-B2E8-B10DDB5AF1CB}|MyProject\\MyProject.pyproj|C:\\Users\\kravt\\Desktop\\MyProject\\MyProject\\app\\static\\css\\login.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{3F238237-D45C-4E17-B2E8-B10DDB5AF1CB}|MyProject\\MyProject.pyproj|solutionrelative:MyProject\\app\\static\\css\\login.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F238237-D45C-4E17-B2E8-B10DDB5AF1CB}|MyProject\\MyProject.pyproj|C:\\Users\\kravt\\Desktop\\MyProject\\MyProject\\app\\templates\\app\\about.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3F238237-D45C-4E17-B2E8-B10DDB5AF1CB}|MyProject\\MyProject.pyproj|solutionrelative:MyProject\\app\\templates\\app\\about.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F238237-D45C-4E17-B2E8-B10DDB5AF1CB}|MyProject\\MyProject.pyproj|C:\\Users\\kravt\\Desktop\\MyProject\\MyProject\\app\\templates\\app\\base.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3F238237-D45C-4E17-B2E8-B10DDB5AF1CB}|MyProject\\MyProject.pyproj|solutionrelative:MyProject\\app\\templates\\app\\base.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F238237-D45C-4E17-B2E8-B10DDB5AF1CB}|MyProject\\MyProject.pyproj|C:\\Users\\kravt\\Desktop\\MyProject\\MyProject\\app\\templates\\app\\newpost.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3F238237-D45C-4E17-B2E8-B10DDB5AF1CB}|MyProject\\MyProject.pyproj|solutionrelative:MyProject\\app\\templates\\app\\newpost.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F238237-D45C-4E17-B2E8-B10DDB5AF1CB}|MyProject\\MyProject.pyproj|C:\\Users\\kravt\\Desktop\\MyProject\\MyProject\\MyProject\\settings.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{3F238237-D45C-4E17-B2E8-B10DDB5AF1CB}|MyProject\\MyProject.pyproj|solutionrelative:MyProject\\MyProject\\settings.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F238237-D45C-4E17-B2E8-B10DDB5AF1CB}|MyProject\\MyProject.pyproj|C:\\Users\\kravt\\Desktop\\MyProject\\MyProject\\app\\static\\css\\about.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{3F238237-D45C-4E17-B2E8-B10DDB5AF1CB}|MyProject\\MyProject.pyproj|solutionrelative:MyProject\\app\\static\\css\\about.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F238237-D45C-4E17-B2E8-B10DDB5AF1CB}|MyProject\\MyProject.pyproj|C:\\Users\\kravt\\Desktop\\MyProject\\MyProject\\app\\static\\app\\content\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{3F238237-D45C-4E17-B2E8-B10DDB5AF1CB}|MyProject\\MyProject.pyproj|solutionrelative:MyProject\\app\\static\\app\\content\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F238237-D45C-4E17-B2E8-B10DDB5AF1CB}|MyProject\\MyProject.pyproj|C:\\Users\\kravt\\Desktop\\MyProject\\MyProject\\app\\templates\\app\\loginpartial.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3F238237-D45C-4E17-B2E8-B10DDB5AF1CB}|MyProject\\MyProject.pyproj|solutionrelative:MyProject\\app\\templates\\app\\loginpartial.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F238237-D45C-4E17-B2E8-B10DDB5AF1CB}|MyProject\\MyProject.pyproj|C:\\Users\\kravt\\Desktop\\MyProject\\MyProject\\app\\templates\\app\\login.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3F238237-D45C-4E17-B2E8-B10DDB5AF1CB}|MyProject\\MyProject.pyproj|solutionrelative:MyProject\\app\\templates\\app\\login.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F238237-D45C-4E17-B2E8-B10DDB5AF1CB}|MyProject\\MyProject.pyproj|C:\\Users\\kravt\\Desktop\\MyProject\\MyProject\\app\\static\\css\\registration.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{3F238237-D45C-4E17-B2E8-B10DDB5AF1CB}|MyProject\\MyProject.pyproj|solutionrelative:MyProject\\app\\static\\css\\registration.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F238237-D45C-4E17-B2E8-B10DDB5AF1CB}|MyProject\\MyProject.pyproj|C:\\Users\\kravt\\Desktop\\MyProject\\MyProject\\app\\templates\\app\\registration.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3F238237-D45C-4E17-B2E8-B10DDB5AF1CB}|MyProject\\MyProject.pyproj|solutionrelative:MyProject\\app\\templates\\app\\registration.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "base.css",
+              "DocumentMoniker": "C:\\Users\\kravt\\Desktop\\MyProject\\MyProject\\app\\static\\css\\base.css",
+              "RelativeDocumentMoniker": "MyProject\\app\\static\\css\\base.css",
+              "ToolTip": "C:\\Users\\kravt\\Desktop\\MyProject\\MyProject\\app\\static\\css\\base.css",
+              "RelativeToolTip": "MyProject\\app\\static\\css\\base.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-11-26T20:47:11.299Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "login.css",
+              "DocumentMoniker": "C:\\Users\\kravt\\Desktop\\MyProject\\MyProject\\app\\static\\css\\login.css",
+              "RelativeDocumentMoniker": "MyProject\\app\\static\\css\\login.css",
+              "ToolTip": "C:\\Users\\kravt\\Desktop\\MyProject\\MyProject\\app\\static\\css\\login.css",
+              "RelativeToolTip": "MyProject\\app\\static\\css\\login.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-11-27T12:34:32.263Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "blog.html",
+              "DocumentMoniker": "C:\\Users\\kravt\\Desktop\\MyProject\\MyProject\\app\\templates\\app\\blog.html",
+              "RelativeDocumentMoniker": "MyProject\\app\\templates\\app\\blog.html",
+              "ToolTip": "C:\\Users\\kravt\\Desktop\\MyProject\\MyProject\\app\\templates\\app\\blog.html",
+              "RelativeToolTip": "MyProject\\app\\templates\\app\\blog.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-11-26T20:52:06.985Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "contact.html",
+              "DocumentMoniker": "C:\\Users\\kravt\\Desktop\\MyProject\\MyProject\\app\\templates\\app\\contact.html",
+              "RelativeDocumentMoniker": "MyProject\\app\\templates\\app\\contact.html",
+              "ToolTip": "C:\\Users\\kravt\\Desktop\\MyProject\\MyProject\\app\\templates\\app\\contact.html",
+              "RelativeToolTip": "MyProject\\app\\templates\\app\\contact.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-11-27T12:30:26.335Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "forms.py",
+              "DocumentMoniker": "C:\\Users\\kravt\\Desktop\\MyProject\\MyProject\\app\\forms.py",
+              "RelativeDocumentMoniker": "MyProject\\app\\forms.py",
+              "ToolTip": "C:\\Users\\kravt\\Desktop\\MyProject\\MyProject\\app\\forms.py",
+              "RelativeToolTip": "MyProject\\app\\forms.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAF0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2025-11-27T12:38:09.67Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "newpost.html",
+              "DocumentMoniker": "C:\\Users\\kravt\\Desktop\\MyProject\\MyProject\\app\\templates\\app\\newpost.html",
+              "RelativeDocumentMoniker": "MyProject\\app\\templates\\app\\newpost.html",
+              "ToolTip": "C:\\Users\\kravt\\Desktop\\MyProject\\MyProject\\app\\templates\\app\\newpost.html",
+              "RelativeToolTip": "MyProject\\app\\templates\\app\\newpost.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-11-27T16:53:11.227Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "views.py",
+              "DocumentMoniker": "C:\\Users\\kravt\\Desktop\\MyProject\\MyProject\\app\\views.py",
+              "RelativeDocumentMoniker": "MyProject\\app\\views.py",
+              "ToolTip": "C:\\Users\\kravt\\Desktop\\MyProject\\MyProject\\app\\views.py",
+              "RelativeToolTip": "MyProject\\app\\views.py",
+              "ViewState": "AgIAAL0AAAAAAAAAAAAMwNkAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2025-11-27T13:18:22.631Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "videopost.html",
+              "DocumentMoniker": "C:\\Users\\kravt\\Desktop\\MyProject\\MyProject\\app\\templates\\app\\videopost.html",
+              "RelativeDocumentMoniker": "MyProject\\app\\templates\\app\\videopost.html",
+              "ToolTip": "C:\\Users\\kravt\\Desktop\\MyProject\\MyProject\\app\\templates\\app\\videopost.html",
+              "RelativeToolTip": "MyProject\\app\\templates\\app\\videopost.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-11-27T17:39:49.313Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "base.html",
+              "DocumentMoniker": "C:\\Users\\kravt\\Desktop\\MyProject\\MyProject\\app\\templates\\app\\base.html",
+              "RelativeDocumentMoniker": "MyProject\\app\\templates\\app\\base.html",
+              "ToolTip": "C:\\Users\\kravt\\Desktop\\MyProject\\MyProject\\app\\templates\\app\\base.html",
+              "RelativeToolTip": "MyProject\\app\\templates\\app\\base.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-11-26T20:42:32.688Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "about.html",
+              "DocumentMoniker": "C:\\Users\\kravt\\Desktop\\MyProject\\MyProject\\app\\templates\\app\\about.html",
+              "RelativeDocumentMoniker": "MyProject\\app\\templates\\app\\about.html",
+              "ToolTip": "C:\\Users\\kravt\\Desktop\\MyProject\\MyProject\\app\\templates\\app\\about.html",
+              "RelativeToolTip": "MyProject\\app\\templates\\app\\about.html",
+              "ViewState": "AgIAAFoAAAAAAAAAAAAAABUAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-11-27T12:12:53.061Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "settings.py",
+              "DocumentMoniker": "C:\\Users\\kravt\\Desktop\\MyProject\\MyProject\\MyProject\\settings.py",
+              "RelativeDocumentMoniker": "MyProject\\MyProject\\settings.py",
+              "ToolTip": "C:\\Users\\kravt\\Desktop\\MyProject\\MyProject\\MyProject\\settings.py",
+              "RelativeToolTip": "MyProject\\MyProject\\settings.py",
+              "ViewState": "AgIAAHIAAAAAAAAAAAAAAEkAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2025-11-27T16:37:39.754Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "about.css",
+              "DocumentMoniker": "C:\\Users\\kravt\\Desktop\\MyProject\\MyProject\\app\\static\\css\\about.css",
+              "RelativeDocumentMoniker": "MyProject\\app\\static\\css\\about.css",
+              "ToolTip": "C:\\Users\\kravt\\Desktop\\MyProject\\MyProject\\app\\static\\css\\about.css",
+              "RelativeToolTip": "MyProject\\app\\static\\css\\about.css",
+              "ViewState": "AgIAAAQAAAAAAAAAAADwvykAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-11-25T16:36:04.74Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "models.py",
+              "DocumentMoniker": "C:\\Users\\kravt\\Desktop\\MyProject\\MyProject\\app\\models.py",
+              "RelativeDocumentMoniker": "MyProject\\app\\models.py",
+              "ToolTip": "C:\\Users\\kravt\\Desktop\\MyProject\\MyProject\\app\\models.py",
+              "RelativeToolTip": "MyProject\\app\\models.py",
+              "ViewState": "AgIAADsAAAAAAAAAAAAAAE8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2025-11-27T13:18:31.775Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "blogpost.html",
+              "DocumentMoniker": "C:\\Users\\kravt\\Desktop\\MyProject\\MyProject\\app\\templates\\app\\blogpost.html",
+              "RelativeDocumentMoniker": "MyProject\\app\\templates\\app\\blogpost.html",
+              "ToolTip": "C:\\Users\\kravt\\Desktop\\MyProject\\MyProject\\app\\templates\\app\\blogpost.html",
+              "RelativeToolTip": "MyProject\\app\\templates\\app\\blogpost.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-11-27T15:15:09.192Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "index.html",
+              "DocumentMoniker": "C:\\Users\\kravt\\Desktop\\MyProject\\MyProject\\app\\templates\\app\\index.html",
+              "RelativeDocumentMoniker": "MyProject\\app\\templates\\app\\index.html",
+              "ToolTip": "C:\\Users\\kravt\\Desktop\\MyProject\\MyProject\\app\\templates\\app\\index.html",
+              "RelativeToolTip": "MyProject\\app\\templates\\app\\index.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-11-25T16:38:13.128Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "login.html",
+              "DocumentMoniker": "C:\\Users\\kravt\\Desktop\\MyProject\\MyProject\\app\\templates\\app\\login.html",
+              "RelativeDocumentMoniker": "MyProject\\app\\templates\\app\\login.html",
+              "ToolTip": "C:\\Users\\kravt\\Desktop\\MyProject\\MyProject\\app\\templates\\app\\login.html",
+              "RelativeToolTip": "MyProject\\app\\templates\\app\\login.html",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAAAE0AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-11-27T12:32:10.675Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "loginpartial.html",
+              "DocumentMoniker": "C:\\Users\\kravt\\Desktop\\MyProject\\MyProject\\app\\templates\\app\\loginpartial.html",
+              "RelativeDocumentMoniker": "MyProject\\app\\templates\\app\\loginpartial.html",
+              "ToolTip": "C:\\Users\\kravt\\Desktop\\MyProject\\MyProject\\app\\templates\\app\\loginpartial.html",
+              "RelativeToolTip": "MyProject\\app\\templates\\app\\loginpartial.html",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABkAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-11-27T12:54:56.099Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\kravt\\Desktop\\MyProject\\MyProject\\app\\static\\app\\content\\site.css",
+              "RelativeDocumentMoniker": "MyProject\\app\\static\\app\\content\\site.css",
+              "ToolTip": "C:\\Users\\kravt\\Desktop\\MyProject\\MyProject\\app\\static\\app\\content\\site.css",
+              "RelativeToolTip": "MyProject\\app\\static\\app\\content\\site.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-11-27T15:31:01.067Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "registration.css",
+              "DocumentMoniker": "C:\\Users\\kravt\\Desktop\\MyProject\\MyProject\\app\\static\\css\\registration.css",
+              "RelativeDocumentMoniker": "MyProject\\app\\static\\css\\registration.css",
+              "ToolTip": "C:\\Users\\kravt\\Desktop\\MyProject\\MyProject\\app\\static\\css\\registration.css",
+              "RelativeToolTip": "MyProject\\app\\static\\css\\registration.css",
+              "ViewState": "AgIAAGwAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-11-27T12:46:15.002Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "contact.css",
+              "DocumentMoniker": "C:\\Users\\kravt\\Desktop\\MyProject\\MyProject\\app\\static\\css\\contact.css",
+              "RelativeDocumentMoniker": "MyProject\\app\\static\\css\\contact.css",
+              "ToolTip": "C:\\Users\\kravt\\Desktop\\MyProject\\MyProject\\app\\static\\css\\contact.css",
+              "RelativeToolTip": "MyProject\\app\\static\\css\\contact.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-11-27T12:31:07.516Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "registration.html",
+              "DocumentMoniker": "C:\\Users\\kravt\\Desktop\\MyProject\\MyProject\\app\\templates\\app\\registration.html",
+              "RelativeDocumentMoniker": "MyProject\\app\\templates\\app\\registration.html",
+              "ToolTip": "C:\\Users\\kravt\\Desktop\\MyProject\\MyProject\\app\\templates\\app\\registration.html",
+              "RelativeToolTip": "MyProject\\app\\templates\\app\\registration.html",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAAEQAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-11-27T12:44:12.202Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

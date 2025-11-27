@@ -1,0 +1,97 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kravt\\Desktop\\MyProject\\MyProject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3F238237-D45C-4E17-B2E8-B10DDB5AF1CB}|MyProject\\MyProject.pyproj|C:\\Users\\kravt\\Desktop\\MyProject\\MyProject\\MyProject\\app\\templates\\app\\contact.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3F238237-D45C-4E17-B2E8-B10DDB5AF1CB}|MyProject\\MyProject.pyproj|solutionrelative:MyProject\\app\\templates\\app\\contact.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F238237-D45C-4E17-B2E8-B10DDB5AF1CB}|MyProject\\MyProject.pyproj|C:\\Users\\kravt\\Desktop\\MyProject\\MyProject\\MyProject\\app\\templates\\app\\base.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3F238237-D45C-4E17-B2E8-B10DDB5AF1CB}|MyProject\\MyProject.pyproj|solutionrelative:MyProject\\app\\templates\\app\\base.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F238237-D45C-4E17-B2E8-B10DDB5AF1CB}|MyProject\\MyProject.pyproj|C:\\Users\\kravt\\Desktop\\MyProject\\MyProject\\MyProject\\app\\static\\app\\scripts\\contact.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{3F238237-D45C-4E17-B2E8-B10DDB5AF1CB}|MyProject\\MyProject.pyproj|solutionrelative:MyProject\\app\\static\\app\\scripts\\contact.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F238237-D45C-4E17-B2E8-B10DDB5AF1CB}|MyProject\\MyProject.pyproj|C:\\Users\\kravt\\Desktop\\MyProject\\MyProject\\MyProject\\app\\views.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{3F238237-D45C-4E17-B2E8-B10DDB5AF1CB}|MyProject\\MyProject.pyproj|solutionrelative:MyProject\\app\\views.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "base.html",
+              "DocumentMoniker": "C:\\Users\\kravt\\Desktop\\MyProject\\MyProject\\MyProject\\app\\templates\\app\\base.html",
+              "RelativeDocumentMoniker": "MyProject\\app\\templates\\app\\base.html",
+              "ToolTip": "C:\\Users\\kravt\\Desktop\\MyProject\\MyProject\\MyProject\\app\\templates\\app\\base.html",
+              "RelativeToolTip": "MyProject\\app\\templates\\app\\base.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-11-19T21:53:09.994Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "views.py",
+              "DocumentMoniker": "C:\\Users\\kravt\\Desktop\\MyProject\\MyProject\\MyProject\\app\\views.py",
+              "RelativeDocumentMoniker": "MyProject\\app\\views.py",
+              "ToolTip": "C:\\Users\\kravt\\Desktop\\MyProject\\MyProject\\MyProject\\app\\views.py",
+              "RelativeToolTip": "MyProject\\app\\views.py",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2025-11-19T21:38:15.948Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "contact.html",
+              "DocumentMoniker": "C:\\Users\\kravt\\Desktop\\MyProject\\MyProject\\MyProject\\app\\templates\\app\\contact.html",
+              "RelativeDocumentMoniker": "MyProject\\app\\templates\\app\\contact.html",
+              "ToolTip": "C:\\Users\\kravt\\Desktop\\MyProject\\MyProject\\MyProject\\app\\templates\\app\\contact.html",
+              "RelativeToolTip": "MyProject\\app\\templates\\app\\contact.html",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAAA4AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-11-19T21:34:11.049Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "contact.js",
+              "DocumentMoniker": "C:\\Users\\kravt\\Desktop\\MyProject\\MyProject\\MyProject\\app\\static\\app\\scripts\\contact.js",
+              "RelativeDocumentMoniker": "MyProject\\app\\static\\app\\scripts\\contact.js",
+              "ToolTip": "C:\\Users\\kravt\\Desktop\\MyProject\\MyProject\\MyProject\\app\\static\\app\\scripts\\contact.js",
+              "RelativeToolTip": "MyProject\\app\\static\\app\\scripts\\contact.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-11-19T21:09:12.469Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

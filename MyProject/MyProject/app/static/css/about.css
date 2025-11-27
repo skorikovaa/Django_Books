@@ -1,0 +1,244 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+/*Сброс стилей*/
+
+body {
+    background-color: #f5f7fa;
+    color: #333;
+    line-height: 1.6;
+}
+/*Основной контейнер страницы*/
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Стиль верхней шапки */
+header {
+    background: linear-gradient(135deg, #2c3e50, #4a6491);
+    color: white;
+    padding: 1rem 0;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+/*Стили логотипа */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-icon {
+    font-size: 2rem;
+}
+
+.logo-text {
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+/*Навигационное меню шапки */
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+/*Ссылки навигации */
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+    /*Эффект при наведении на ссылку навигации */
+    nav a:hover {
+        color: #e0e0e0;
+    }
+
+/* Секция с главным заголовком с наложением шахматного градиента */
+.hero {
+    background: linear-gradient(rgba(44, 62, 80, 0.8), rgba(44, 62, 80, 0.9)), url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" fill="%234a6491"/><path d="M0 0L100 100M100 0L0 100" stroke="%232c3e50" stroke-width="2"/></svg>');
+    color: white;
+    padding: 4rem 0;
+    text-align: center;
+}
+    /*Заголовок*/
+    .hero h1 {
+        font-size: 2.5rem;
+        margin-bottom: 1rem;
+    }
+    
+    /*Текст заголовка */
+    .hero p {
+        font-size: 1.2rem;
+        max-width: 700px;
+        margin: 0 auto;
+    }
+
+/* Основной контент страницы с большим вертикальным отступом */
+.about-content {
+    padding: 4rem 0;
+}
+/*Заголовок наша мисссия и возможности */
+.section-title {
+    text-align: center;
+    margin-bottom: 3rem;
+    color: #2c3e50;
+    font-size: 2rem;
+}
+/*Создание двух текстовых колонок*/
+.about-text {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    margin-bottom: 4rem;
+}
+/*Текст в колонках */
+.text-block {
+    background: white;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+    /*Заголовки в текстовых блоках */
+    .text-block h3 {
+        color: #2c3e50;
+        margin-bottom: 1rem;
+        font-size: 1.5rem;
+    }
+
+/* Карточки ключевые возможности */
+.features {
+    margin-bottom: 4rem;
+}
+/*Контейнер для карточек */
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+}
+/*Отдельная карточка с смещением при наведении*/
+.feature-card {
+    background: white;
+    padding: 2rem;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s;
+}
+    /*Смещении вверх при наведении*/
+    .feature-card:hover {
+        transform: translateY(-5px);
+    }
+/*Иконки в ккарточках*/
+.feature-icon {
+    font-size: 2.5rem;
+    color: #4a6491;
+    margin-bottom: 1rem;
+}
+/*Заголовок карточек */
+.feature-card h3 {
+    margin-bottom: 1rem;
+    color: #2c3e50;
+}
+
+/* Полезные ресурсы */
+.resources {
+    margin-bottom: 4rem;
+}
+/* Контейнер для колонки карточек */
+.resources-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+/*Отдельная карточка полезных ресурсов*/
+.resource-card {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+    .resource-card h3 {
+        color: #2c3e50;
+        margin-bottom: 0.5rem;
+    }
+
+    .resource-card a {
+        color: #4a6491;
+        text-decoration: none;
+        font-weight: 500;
+    }
+        /*При наведении ссылки подчеркиваются */
+        .resource-card a:hover {
+            text-decoration: underline;
+        }
+
+/* Подвал нижнего содержимого */
+footer {
+    background: #2c3e50;
+    color: white;
+    padding: 3rem 0;
+    text-align: center;
+}
+
+.footer-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+}
+/*Контейнер для ссылок подвала*/
+.footer-links {
+    display: flex;
+    gap: 20px;
+}
+    /*Стили ссылок подвала без подчеркивания */
+    .footer-links a {
+        color: #e0e0e0;
+        text-decoration: none;
+    }
+
+        .footer-links a:hover {
+            color: white;
+        }
+/*Блок с информацией об авторских правах */
+.copyright {
+    margin-top: 2rem;
+    color: #b0b0b0;
+    font-size: 0.9rem;
+}
+
+/* Адаптация к телефону */
+/*Изменяет сетку текстовых блоков на одну колонку 
+        Меняет направление flex-контейнера на вертикальное 
+        Разрешает перенос пунктов меню на новую строку */
+@media (max-width: 768px) {
+    .about-text {
+        grid-template-columns: 1fr;
+    }
+
+    .header-content {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero h1 {
+        font-size: 2rem;
+    }
+}

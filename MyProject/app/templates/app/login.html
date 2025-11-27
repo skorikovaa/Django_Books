@@ -1,0 +1,86 @@
+﻿{% extends "app/base.html" %}
+{% load static %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'css/login.css' %}">
+{% endblock %}
+
+{% block title %}Вход в систему{% endblock %}
+
+{% block content %}
+<div class="container my-5">
+    <div class="row justify-content-center">
+        <div class="col-lg-8 col-md-10">
+            <!-- Заголовки -->
+            <div class="text-center mb-5">
+                <h1 class="display-4 fw-bold text-primary mb-3">Вход в систему</h1>
+                <h2 class="h3 text-muted">Авторизуйтесь в вашем аккаунте</h2>
+            </div>
+
+            <!-- Форма входа -->
+            <section class="login-form bg-white rounded-3 shadow-lg p-4 p-md-5">
+                <div class="text-center mb-4">
+                    <span class="h2 fw-bold text-primary d-block mb-2">Введите ваши данные</span>
+                    <p class="text-muted form-description">
+                        Используйте локальную учетную запись для входа в систему
+                    </p>
+                </div>
+
+                <form action="." method="post" class="needs-validation" novalidate>
+                    {% csrf_token %}
+                    <input type="hidden" name="next" value="/" />
+
+                    <!-- Имя пользователя -->
+                    <div class="mb-4">
+                        <label for="{{ form.username.id_for_label }}" class="form-label fw-semibold fs-5 text-dark">
+                            Имя пользователя
+                        </label>
+                        {{ form.username }}
+                        <div class="invalid-feedback">
+                            Пожалуйста, введите имя пользователя.
+                        </div>
+                    </div>
+
+                    <!-- Пароль -->
+                    <div class="mb-4">
+                        <label for="{{ form.password.id_for_label }}" class="form-label fw-semibold fs-5 text-dark">
+                            Пароль
+                        </label>
+                        {{ form.password }}
+                        <div class="invalid-feedback">
+                            Пожалуйста, введите ваш пароль.
+                        </div>
+                    </div>
+
+                    <!-- Сообщения об ошибках -->
+                    {% if form.errors %}
+                    <div class="alert alert-danger alert-dismissible fade show" role="alert">
+                        <strong>Ошибка!</strong> Пожалуйста, введите правильное имя пользователя и пароль.
+                        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+                    </div>
+                    {% endif %}
+
+                    <!-- Кнопка отправки -->
+                    <div class="text-center mt-4">
+                        <button type="submit" class="btn btn-primary btn-lg px-5 py-3 fs-6 fw-bold text-uppercase letter-spacing-1 w-100">
+                            ВОЙТИ В СИСТЕМУ
+                        </button>
+                    </div>
+                </form>
+
+                <!-- Дополнительные ссылки -->
+                <div class="text-center mt-4 pt-3 border-top">
+                    <p class="text-muted mb-2">Нет аккаунта?</p>
+                    <a href="{% url 'registration' %}" class="btn btn-outline-primary btn-sm">Зарегистрироваться</a>
+                </div>
+            </section>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+    {% load static %}
+<script src="{% static 'app/scripts/jquery.validate.min.js' %}"></script>
+<script src="{% static 'app/scripts/contact.js' %}"></script>
+{% endblock %}

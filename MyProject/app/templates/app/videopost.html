@@ -1,0 +1,36 @@
+﻿{% extends "app/base.html" %}
+{% load static %}
+
+{% block content %}
+
+<div class="container mt-4">
+    <h1 class="text-center mb-5">{{ title }}</h1>
+
+    <!-- Первое видео -->
+    <div class="row mb-5">
+        <div class="col-12">
+            <h2 class="text-center mb-4 text-purple">Атмосфера библиотеки</h2>
+            <div class="ratio ratio-16x9 bg-light rounded-3 shadow">
+                <video controls poster="/media/poster1.webp" class="rounded-3">
+                    <source src="/media/media1.mp4" type="video/mp4">
+                </video>
+            </div>
+        </div>
+    </div>
+
+    <hr class="my-5">
+
+    <!-- Второе видео -->
+    <div class="row">
+        <div class="col-12">
+            <h2 class="text-center mb-4 text-purple">Магия чтения</h2>
+            <div class="ratio ratio-16x9 bg-light rounded-3 shadow">
+                <video controls poster="/media/poster2.webp" class="rounded-3">
+                    <source src="/media/media2.mp4" type="video/mp4">
+                </video>
+            </div>
+        </div>
+    </div>
+</div>
+
+{% endblock %}

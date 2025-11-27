@@ -1,0 +1,62 @@
+﻿<!-- templates/links.html -->
+{% extends 'app/base.html' %}
+{% load static %}
+
+{% block title %}Полезные ссылки - Электронная Библиотека{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'css/links.css' %}">
+{% endblock %}
+
+{% block content %}
+<div class="container my-5">
+    <section class="resources">
+        <!-- Заголовок секции -->
+        <div class="row justify-content-center mb-5">
+            <div class="col-lg-8 text-center">
+                <h2 class="section-title display-5 fw-bold text-primary mb-3">Полезные ресурсы</h2>
+                <div class="title-divider mx-auto bg-secondary" style="width: 80px; height: 4px; border-radius: 2px;"></div>
+            </div>
+        </div>
+
+        <!-- Карточки ресурсов -->
+        <div class="row g-4">
+            <!-- Карточка 1 -->
+            <div class="col-lg-4 col-md-6">
+                <div class="resource-card card border-0 shadow-sm h-100 transition-all">
+                    <img src="{% static 'app/content/Nazionalnaya.webp' %}" class="card-img-top" alt="Современная библиотека" style="height: 250px; object-fit: cover;">
+                    <div class="card-body d-flex flex-column">
+                        <h3 class="card-title h5 fw-bold text-primary mb-3">Национальная электронная библиотека (НЭБ)</h3>
+                        <p class="card-text text-muted flex-grow-1">Крупнейший государственный проект, предоставляющий доступ к оцифрованным изданиям из фондов российских библиотек. Незаменимый ресурс для студентов и исследователей.</p>
+                        <a href="https://rusneb.ru" target="_blank" class="btn btn-primary mt-auto align-self-start">Посетить сайт</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Карточка 2 -->
+            <div class="col-lg-4 col-md-6">
+                <div class="resource-card card border-0 shadow-sm h-100 transition-all">
+                    <img src="{% static 'app/content/Biblioteka mochkowa.webp' %}" class="card-img-top" alt="Русскоязычная электронная библиотека в Интернете" style="height: 250px; object-fit: cover;">
+                    <div class="card-body d-flex flex-column">
+                        <h3 class="card-title h5 fw-bold text-primary mb-3">Библиотека Максима Мошкова (Lib.ru)</h3>
+                        <p class="card-text text-muted flex-grow-1">Одна из старейших и самых известных бесплатных электронных библиотек в российском интернете. Здесь можно найти огромное количество произведений классической и современной литературы.</p>
+                        <a href="http://www.lib.ru" target="_blank" class="btn btn-primary mt-auto align-self-start">Посетить сайт</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Карточка 3 -->
+            <div class="col-lg-4 col-md-6">
+                <div class="resource-card card border-0 shadow-sm h-100 transition-all">
+                    <img src="{% static 'app/content/Google Academy.webp' %}" class="card-img-top" alt="Расширенный поиск" style="height: 250px; object-fit: cover;">
+                    <div class="card-body d-flex flex-column">
+                        <h3 class="card-title h5 fw-bold text-primary mb-3">Google Академия (Google Scholar)</h3>
+                        <p class="card-text text-muted flex-grow-1">Мощный поисковый инструмент для научной литературы: статьи, диссертации, книги и тезисы из различных областей знаний. Помогает отслеживать цитируемость публикаций.</p>
+                        <a href="https://scholar.google.com" target="_blank" class="btn btn-primary mt-auto align-self-start">Посетить сайт</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</div>
+    {% endblock %}

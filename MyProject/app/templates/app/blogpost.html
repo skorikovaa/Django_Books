@@ -1,0 +1,96 @@
+﻿{% extends "app/base.html" %}
+{% load static %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'css/about.css' %}">
+{% endblock %}
+
+{% block content %}
+
+<div class="container mt-4">
+    <div class="row justify-content-center">
+        <div class="col-md-10 col-lg-8">
+
+            <!-- Заголовок и содержание поста -->
+            <article class="blog-post mb-5">
+                <h2 class="blog-post-title mb-3 text-center">{{post_1.title}}</h2>
+
+                {% if post_1.image and post_1.image.url != "/media/temp.jpg" %}
+                <div class="text-center mb-4">
+                    <img src="{{ post_1.image.url }}" alt="Изображение статьи" class="img-fluid rounded shadow">
+                </div>
+                {% endif %}
+
+                <div class="blog-post-content">
+                    <p class="lead">{{post_1.content|linebreaksbr}}</p>
+                </div>
+            </article>
+
+            <!-- Форма комментария -->
+            {% if user.is_authenticated %}
+            <div class="card mb-4 purple-form-card">
+                <div class="card-header purple-form-header">
+                    <h4 class="mb-0"><i class="fas fa-comment-plus"></i> Добавить комментарий</h4>
+                </div>
+                <div class="card-body">
+                    <form method="POST">
+                        {% csrf_token %}
+                        <div class="mb-3">
+                            {{form.as_p}}
+                        </div>
+                        <button type="submit" class="btn purple-btn">
+                            <i class="fas fa-paper-plane"></i> Отправить комментарий
+                        </button>
+                    </form>
+                </div>
+            </div>
+            {% else %}
+            <div class="alert alert-info text-center">
+                <h4><i class="fas fa-info-circle"></i> Для добавления своего комментария, пожалуйста, авторизуйтесь</h4>
+                <a href="{% url 'login' %}" class="btn btn-primary mt-2">Войти</a>
+            </div>
+            {% endif %}
+
+            <!-- Список комментариев -->
+            <div class="comments-section">
+                <h3 class="mb-4 border-bottom pb-2">
+                    <i class="fas fa-comments"></i> Комментарии
+                    <span class="badge bg-secondary">{{ comments.count }}</span>
+                </h3>
+
+                {% for comment in comments %}
+                <div class="card comment-card mb-3">
+                    <div class="card-body">
+                        <div class="d-flex justify-content-between align-items-start mb-2">
+                            <div>
+                                <h6 class="card-subtitle mb-1 text-primary">
+                                    <i class="fas fa-user"></i> {{comment.author}}
+                                </h6>
+                                <small class="text-muted">
+                                    <i class="fas fa-clock"></i> {{comment.date}}
+                                </small>
+                            </div>
+                        </div>
+                        <p class="card-text mt-3">{{comment.text|linebreaksbr}}</p>
+                    </div>
+                </div>
+                {% empty %}
+                <div class="text-center py-4">
+                    <i class="fas fa-comment-slash fa-3x text-muted mb-3"></i>
+                    <p class="text-muted">Пока нет комментариев. Будьте первым!</p>
+                </div>
+                {% endfor %}
+            </div>
+
+            <!-- Кнопка назад -->
+            <div class="text-center mt-5">
+                <a href="{% url 'blog' %}" class="btn btn-outline-secondary">
+                    <i class="fas fa-arrow-left"></i> Назад к списку статей
+                </a>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+{% endblock %}

@@ -1,0 +1,130 @@
+/* Наследуем основные стили */
+:root {
+    --primary: #2c3e50;
+    --secondary: #4a6491;
+}
+
+.text-primary {
+    color: var(--primary) !important;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, var(--secondary), var(--primary)) !important;
+    border: none !important;
+    transition: all 0.3s ease;
+}
+
+    .btn-primary:hover {
+        background: linear-gradient(135deg, var(--primary), var(--secondary)) !important;
+        transform: translateY(-2px);
+        box-shadow: 0 8px 20px rgba(44, 62, 80, 0.3);
+    }
+
+.btn-outline-primary {
+    border-color: var(--primary) !important;
+    color: var(--primary) !important;
+}
+
+    .btn-outline-primary:hover {
+        background-color: var(--primary) !important;
+        border-color: var(--primary) !important;
+        color: white !important;
+    }
+
+.letter-spacing-1 {
+    letter-spacing: 0.5px;
+}
+
+/* Стилизация полей формы */
+.form-control, .form-select {
+    border: 2px solid #e9ecef;
+    padding: 0.75rem 1rem;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    background-color: #f8f9fa;
+    border-radius: 0.5rem;
+    width: 100%;
+}
+
+    .form-control:focus, .form-select:focus {
+        border-color: var(--secondary);
+        box-shadow: 0 0 0 0.2rem rgba(74, 100, 145, 0.25);
+        background-color: #fff;
+    }
+
+/* Стили для ошибок */
+.invalid-feedback {
+    display: block;
+    width: 100%;
+    margin-top: 0.25rem;
+    font-size: 0.875em;
+    color: #dc3545;
+}
+
+.form-text {
+    font-size: 0.875rem;
+    color: #6c757d;
+}
+
+/* Валидация */
+.was-validated .form-control:invalid {
+    border-color: #dc3545;
+    background-color: #fdf2f2;
+}
+
+.was-validated .form-control:valid {
+    border-color: #198754;
+    background-color: #f2fdf2;
+}
+
+/* Адаптация для мобильных устройств */
+@media (max-width: 768px) {
+    .registration-form {
+        padding: 2rem !important;
+        margin: 0 0.5rem;
+    }
+
+    .display-4 {
+        font-size: 2rem;
+    }
+
+    .btn-lg {
+        padding: 0.75rem 2rem !important;
+        font-size: 0.9rem !important;
+    }
+}
+
+@media (max-width: 480px) {
+    .registration-form {
+        padding: 1.5rem !important;
+    }
+
+    .display-4 {
+        font-size: 1.8rem;
+    }
+}
+
+/* Дополнительные стили для страницы регистрации */
+.registration-form {
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.border-top {
+    border-top: 1px solid #e9ecef !important;
+}
+
+/* Убедимся, что поля формы имеют правильные стили */
+input[type="text"],
+input[type="email"],
+input[type="password"],
+textarea,
+select {
+    border: 2px solid #e9ecef;
+    padding: 0.75rem 1rem;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    background-color: #f8f9fa;
+    border-radius: 0.5rem;
+    width: 100%;
+}
